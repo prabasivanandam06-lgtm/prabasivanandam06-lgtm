@@ -48,10 +48,12 @@ I enjoy problem-solving, exploring new technologies, and continuously improving 
 ### 1. Crop and Weed Detection
 - Object detection using YOLOv8.
 - Worked on model training, evaluation, and performance analysis.
+- [View Project on GitHub](https://github.com/prabasivanandam06-lgtm/Crop-and-Weed-Detection)
 
 ### 2. Quality Prediction in a Mining Process
 - Machine learning-based silica concentrate prediction.
 - Performed data preprocessing, regression modelling, and evaluation.
+- [View Project on GitHub](https://github.com/prabasivanandam06-lgtm/Mining-Quality-Prediction)
 
 ### 3. SpendWise – Expense Tracker
 - Developed an expense tracking application using React.js.
