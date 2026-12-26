@@ -63,6 +63,7 @@ I enjoy problem-solving, exploring new technologies, and continuously improving 
 ### 4. Intelligent Document Assistant using RAG
 - Building a document question-answering system using Retrieval-Augmented Generation.
 - Exploring embeddings, vector databases, FAISS, and LLMs.
+- [View Project on GitHub](https://github.com/prabasivanandam06-lgtm/Intelligent-Document-Assistant)
 
 ## 🔬 Research Experience
 
