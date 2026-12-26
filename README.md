@@ -58,6 +58,7 @@ I enjoy problem-solving, exploring new technologies, and continuously improving 
 ### 3. SpendWise – Expense Tracker
 - Developed an expense tracking application using React.js.
 - Includes expense management, budgeting, and analytics.
+- [View Project on GitHub](https://github.com/prabasivanandam06-lgtm/Spendwise)
 
 ### 4. Intelligent Document Assistant using RAG
 - Building a document question-answering system using Retrieval-Augmented Generation.
